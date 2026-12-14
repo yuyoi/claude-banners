@@ -1,0 +1,9 @@
+{
+  "name": "session-brand",
+  "version": "0.1.0",
+  "description": "A coloured name tag for every Claude Code session, picked by the session itself",
+  "author": { "name": "yuyoi" },
+  "license": "MIT",
+  "repository": "https://github.com/yuyoi/claude-banners",
+  "types": "./types/index.d.ts"
+}

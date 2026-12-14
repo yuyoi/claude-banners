@@ -1,0 +1,12 @@
+{
+  "name": "claude-banners",
+  "owner": { "name": "yuyoi" },
+  "description": "Claude Banners: session name tags for Claude Code",
+  "plugins": [
+    {
+      "name": "session-brand",
+      "source": "./",
+      "description": "A coloured name tag for every Claude Code session, picked by the session itself"
+    }
+  ]
+}
